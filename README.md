@@ -22,7 +22,8 @@ Gosto de transformar ideias em produtos que as pessoas usam de verdade.
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Caue2002&theme=tokyonight&no-frame=true&column=7" alt="Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=Caue2002&theme=tokyonight&hide_border=true" alt="Contribution Streak" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Caue2002&theme=tokyonight" alt="Profile Details" width="49%" />
 </p>
 
 <p align="center">

@@ -118,7 +118,7 @@ Trabalho com metodologias ágeis (Scrum/Kanban), desenvolvimento orientado a spe
 
 ## 📜 Certificações
 - 🏅 [AWS Certified AI Practitioner — Credly](https://www.credly.com/badges/4b41ec98-b4b1-4835-9f82-f9c63042e790/linked_in_profile)
-- 🎓 [Trilha Spring Boot — Desafio de Projeto com Spring AI — DIO](https://www.dio.me/certificate/T6CIKX3P/share)
+- 🎓 [Itaú - Java com Inteligência Artificial](https://www.dio.me/certificate/T6CIKX3P/share)
 
 ## 📫 Contato
 - LinkedIn: [linkedin.com/in/ribeiroferreiracaue](https://www.linkedin.com/in/ribeiroferreiracaue)

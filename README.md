@@ -38,7 +38,7 @@ Gosto de transformar ideias em produtos que as pessoas usam de verdade.
 <p align="center">
   <img title="Google Gemini" width="45px" src="https://cdn.simpleicons.org/googlegemini" />
   <img title="MCP" width="45px" src="https://cdn.simpleicons.org/modelcontextprotocol" />
-  <img title="RAG / Embeddings" width="45px" src="https://cdn.simpleicons.org/openai" />
+  <img title="RAG / Embeddings" width="45px" src="https://cdn.simpleicons.org/langchain" />
 </p>
 
 ### Banco de Dados

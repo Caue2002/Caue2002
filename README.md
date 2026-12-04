@@ -17,8 +17,8 @@ Gosto de transformar ideias em produtos que as pessoas usam de verdade.
 ## 📊 Atividade
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Caue2002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1226" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Caue2002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1226" alt="Top Languages" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Caue2002&theme=tokyonight" alt="GitHub Stats" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Caue2002&theme=tokyonight" alt="Repos per Language" width="49%" />
 </p>
 
 <p align="center">

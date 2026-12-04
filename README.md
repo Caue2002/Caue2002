@@ -117,7 +117,7 @@ APIs REST · Arquitetura Hexagonal · Clean Architecture · Padrões de Projeto 
 Trabalho com metodologias ágeis (Scrum/Kanban), desenvolvimento orientado a specs (SDD), domain-driven design, princípios SOLID e revisão de código como parte do fluxo — do discovery à entrega.
 
 ## 📜 Certificações
-- 🏅 [AWS Certified AI Practitioner — Credly](https://www.credly.com/badges/4b41ec98-b4b1-4835-9f82-f9c63042e790/linked_in_profile)
+- 🏅 [Demonstração de AWS Serverless](https://www.credly.com/badges/4b41ec98-b4b1-4835-9f82-f9c63042e790/linked_in_profile)
 - 🎓 [Itaú - Java com Inteligência Artificial](https://www.dio.me/certificate/T6CIKX3P/share)
 
 ## 📫 Contato

@@ -28,8 +28,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan snake-tmp
           git rm -rf .
-          mv dist/* .
-          git add .
+          git add dist
           git commit -m "Update contribution snake"
           git branch -M output
           git push -f origin output
